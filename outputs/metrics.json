@@ -1,0 +1,91 @@
+{
+  "dataset_shape": [
+    1797,
+    65
+  ],
+  "original_dimensions": 64,
+  "components_for_95pct_variance": 40,
+  "compression_ratio_95pct": 0.625,
+  "benchmark": [
+    {
+      "representation": "Original (64D)",
+      "dimensions": 64,
+      "classifier": "LogisticRegression",
+      "accuracy": 0.9778,
+      "macro_f1": 0.9776,
+      "fit_time_ms": 60.05
+    },
+    {
+      "representation": "Original (64D)",
+      "dimensions": 64,
+      "classifier": "SVC_RBF",
+      "accuracy": 0.98,
+      "macro_f1": 0.9799,
+      "fit_time_ms": 94.26
+    },
+    {
+      "representation": "PCA 95% Var (40D)",
+      "dimensions": 40,
+      "classifier": "LogisticRegression",
+      "accuracy": 0.96,
+      "macro_f1": 0.9599,
+      "fit_time_ms": 74.22
+    },
+    {
+      "representation": "PCA 95% Var (40D)",
+      "dimensions": 40,
+      "classifier": "SVC_RBF",
+      "accuracy": 0.9822,
+      "macro_f1": 0.9821,
+      "fit_time_ms": 122.61
+    },
+    {
+      "representation": "PCA (20D)",
+      "dimensions": 20,
+      "classifier": "LogisticRegression",
+      "accuracy": 0.9422,
+      "macro_f1": 0.9418,
+      "fit_time_ms": 64.48
+    },
+    {
+      "representation": "PCA (20D)",
+      "dimensions": 20,
+      "classifier": "SVC_RBF",
+      "accuracy": 0.9778,
+      "macro_f1": 0.9777,
+      "fit_time_ms": 77.7
+    },
+    {
+      "representation": "TruncatedSVD (20D)",
+      "dimensions": 20,
+      "classifier": "LogisticRegression",
+      "accuracy": 0.9422,
+      "macro_f1": 0.9418,
+      "fit_time_ms": 97.37
+    },
+    {
+      "representation": "TruncatedSVD (20D)",
+      "dimensions": 20,
+      "classifier": "SVC_RBF",
+      "accuracy": 0.9778,
+      "macro_f1": 0.9777,
+      "fit_time_ms": 82.13
+    },
+    {
+      "representation": "LDA Supervised (9D)",
+      "dimensions": 9,
+      "classifier": "LogisticRegression",
+      "accuracy": 0.9556,
+      "macro_f1": 0.9555,
+      "fit_time_ms": 99.09
+    },
+    {
+      "representation": "LDA Supervised (9D)",
+      "dimensions": 9,
+      "classifier": "SVC_RBF",
+      "accuracy": 0.9667,
+      "macro_f1": 0.9663,
+      "fit_time_ms": 45.9
+    }
+  ]
+}
